@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-054258-2ADA-LargerTwinPrimeRepresentationsOfListedExceptions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "381a00ec125c3b1c8f82140ce0d430ccc8e1b456b450ed9e4654bd4798e0a5f6",
+      "source": {
+        "revision": "b7be15b60cc49bf0f81d81783c2d22073a4c9052",
+        "path": "README.md",
+        "sha256": "5b1249a268a47b12c0a08eae62a3c1d45fe9bbb92cd81d852e69904c7e68b840",
+        "authors": [
+          "Serhat Güven"
+        ],
+        "locator": "Comments, larger-member witnesses for the table, line 5",
+        "prior_credit": "Serhat Güven, OEIS A401805, revision eight, November 2026."
+      },
+      "reading": {
+        "en": {
+          "statement": "Each of the twelve listed primes $(739, 907, 1579, 2851, 3607, 4153, 6073, 7789, 10663, 12637, 18451, 46807)$ is twice a positive triangular number plus the larger member of a twin prime pair.",
+          "title": "Larger twin prime representations for the listed lower-member exceptions",
+          "value": "The finite comparison shows that these cases distinguish the two choices of twin member."
+        },
+        "zh": {
+          "statement": "所列十二个素数 $(739, 907, 1579, 2851, 3607, 4153, 6073, 7789, 10663, 12637, 18451, 46807)$ 都是一个正三角数的两倍与一对孪生素数的较大成员之和。",
+          "title": "所列较小孪生素数表示例外的较大成员表示",
+          "value": "这个有限比较验证了两个孪生素数成员的选择会产生不同的例外。"
+        }
+      }
+    }
+  }
 }
