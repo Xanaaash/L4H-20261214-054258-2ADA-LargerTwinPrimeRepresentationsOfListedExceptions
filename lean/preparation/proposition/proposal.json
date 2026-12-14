@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "All of a(1)..a(12) are representable with the larger twin member as the anchor.",
+      "id": "source-claim",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ p ∈ ([739, 907, 1579, 2851, 3607, 4153, 6073, 7789, 10663, 12637, 18451, 46807] : List Nat),\n    ∃ k q : Nat, 1 ≤ k ∧ Nat.Prime q ∧ Nat.Prime (q + 2) ∧ p = k * (k + 1) + (q + 2)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-b7be15b60cc49bf0f81d81783c2d22073a4c9052",
+  "reading": {
+    "en": {
+      "contribution": "The finite comparison shows that these cases distinguish the two choices of twin member.",
+      "credit": "Serhat Güven, OEIS A401805, revision eight, November 2026.",
+      "motivation": "The finite comparison shows that these cases distinguish the two choices of twin member.",
+      "statement": "Each of the twelve listed primes $(739, 907, 1579, 2851, 3607, 4153, 6073, 7789, 10663, 12637, 18451, 46807)$ is twice a positive triangular number plus the larger member of a twin prime pair.",
+      "title": "Larger twin prime representations for the listed lower-member exceptions"
+    },
+    "zh": {
+      "contribution": "这个有限比较验证了两个孪生素数成员的选择会产生不同的例外。",
+      "credit": "Serhat Güven，整数数列在线百科全书 A401805，二〇二六年十一月第八版。",
+      "motivation": "这个有限比较验证了两个孪生素数成员的选择会产生不同的例外。",
+      "statement": "所列十二个素数 $(739, 907, 1579, 2851, 3607, 4153, 6073, 7789, 10663, 12637, 18451, 46807)$ 都是一个正三角数的两倍与一对孪生素数的较大成员之和。",
+      "title": "所列较小孪生素数表示例外的较大成员表示"
+    }
+  },
+  "repository": "lean4human/L4H-20261214-054258-2ADA-LargerTwinPrimeRepresentationsOfListedExceptions",
+  "review_scope": {
+    "boundary_cases": "The target includes the smallest and largest listed values, 739 and 46807.",
+    "correspondence": {
+      "conclusion": "Each of the twelve listed primes $(739, 907, 1579, 2851, 3607, 4153, 6073, 7789, 10663, 12637, 18451, 46807)$ is twice a positive triangular number plus the larger member of a twin prime pair.",
+      "correspondence": "The Lean target verifies all twelve larger-member representations independently of the completeness conjecture. Independent trial division confirmed all witnesses.",
+      "definitions": "The pair consists of a prime q and the prime q plus two. The positive integer k indexes twice a triangular number.",
+      "hypotheses": "The two members are $q$ and $q+2$ with both prime. The index $k$ is positive.",
+      "reviewer": "site-review-TfjHqVXqOn6RKaYOsGHeGk70K2aj6Rk5bIjBLiSY1dk",
+      "scope": "Comments, larger-member witnesses for the table, line 5",
+      "source_statement": "All of a(1)..a(12) are representable with the larger twin member as the anchor."
+    },
+    "dependencies": "Mathlib natural number primality and Lean lists.",
+    "domains": "Natural numbers with primality in Mathlib.",
+    "nonvacuity": "The listed value 739 is prime and is congruent to 1 modulo 6. It has the larger-member witness recorded in the source.",
+    "preparer": "site-publication-b7be15b60cc49bf0f81d81783c2d22073a4c9052",
+    "reviewer": "site-review-TfjHqVXqOn6RKaYOsGHeGk70K2aj6Rk5bIjBLiSY1dk",
+    "source_sha256": "5b1249a268a47b12c0a08eae62a3c1d45fe9bbb92cd81d852e69904c7e68b840",
+    "target_digest": "381a00ec125c3b1c8f82140ce0d430ccc8e1b456b450ed9e4654bd4798e0a5f6"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Serhat Güven"
+    ],
+    "locator": "Comments, larger-member witnesses for the table, line 5",
+    "path": "README.md",
+    "prior_credit": "Serhat Güven, OEIS A401805, revision eight, November 2026.",
+    "revision": "b7be15b60cc49bf0f81d81783c2d22073a4c9052",
+    "sha256": "5b1249a268a47b12c0a08eae62a3c1d45fe9bbb92cd81d852e69904c7e68b840"
+  },
+  "source_digest": "5b1249a268a47b12c0a08eae62a3c1d45fe9bbb92cd81d852e69904c7e68b840",
+  "sources": {
+    "README.md": {
+      "sha256": "5b1249a268a47b12c0a08eae62a3c1d45fe9bbb92cd81d852e69904c7e68b840"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Defs\n\ndef wishpool_target_prop : Prop :=\n  ∀ p ∈ ([739, 907, 1579, 2851, 3607, 4153, 6073, 7789, 10663, 12637, 18451, 46807] : List Nat),\n    ∃ k q : Nat, 1 ≤ k ∧ Nat.Prime q ∧ Nat.Prime (q + 2) ∧ p = k * (k + 1) + (q + 2)\n",
+    "state": "preparing",
+    "target_digest": "381a00ec125c3b1c8f82140ce0d430ccc8e1b456b450ed9e4654bd4798e0a5f6"
+  },
+  "target_id": "proposition"
+}

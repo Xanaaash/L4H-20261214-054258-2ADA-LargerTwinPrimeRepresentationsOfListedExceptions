@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "All twelve displayed inputs are positive and the test includes the entire list. The residue requirement excludes anchor three and zero-index coincidences in the lower-member model.",
+      "clause": "source-claim",
+      "conclusion": "Each of the twelve printed values equals the pronic term plus the larger twin prime. The additive equality directly certifies a representation.",
+      "definitions": "The twin witness uses two natural primes separated by two. The triangular term appears doubled as the product of the positive index and its successor.",
+      "dependencies": "Mathlib natural primality, natural arithmetic and finite list membership provide the underlying notions in the elaborated candidate.",
+      "hypotheses": "A valid witness forces a positive index and primes for both twin members. The exception predicate additionally requires a prime input of residue one modulo six.",
+      "nonvacuity": "At the first entry the lower prime is four hundred thirty-one and the index is seventeen. Direct trial division and arithmetic provide witnesses for all twelve.",
+      "quantifiers": "The statement universally tests the twelve inputs by list membership and existentially binds a natural index and lower member of a twin pair.",
+      "scope_and_credit": "The numerical list and larger-member observation are credited to Serhat Güven in OEIS A401805, and the original twin-prime context is cited separately.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "96f4807d3cd30f642e898d264a6d51f69348ef8f179ac12ed2016e6170af8e7a",
+  "repository": "lean4human/L4H-20261214-054258-2ADA-LargerTwinPrimeRepresentationsOfListedExceptions",
+  "reviewer_operation": "site-review-TfjHqVXqOn6RKaYOsGHeGk70K2aj6Rk5bIjBLiSY1dk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Line five records a larger-member witness for every printed exception. The proposition fixes the twelve input values and for each demands natural witnesses for both primes and a positive triangular index, with the larger prime explicitly appearing in the sum.",
+  "source_digest": "5b1249a268a47b12c0a08eae62a3c1d45fe9bbb92cd81d852e69904c7e68b840",
+  "target_id": "proposition"
+}
